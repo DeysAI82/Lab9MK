@@ -1,0 +1,24 @@
+﻿<Window x:Class="Lab9MK.Views.ShellWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Телефонная книга" Height="450" Width="800">
+
+    <DockPanel>
+
+        <!-- Меню -->
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Top">
+            <Button Content="Контакты"
+                    Margin="5"
+                    Command="{Binding ShowContactsCommand}" />
+
+            <Button Content="О программе"
+                    Margin="5"
+                    Command="{Binding ShowAboutCommand}" />
+        </StackPanel>
+
+        <!-- Контент -->
+        <ContentControl Content="{Binding CurrentViewModel}" />
+
+    </DockPanel>
+
+</Window>

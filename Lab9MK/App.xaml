@@ -1,0 +1,19 @@
+﻿<Application x:Class="Lab9MK.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:Lab9MK.ViewModels"
+             xmlns:views="clr-namespace:Lab9MK.Views"
+             xmlns:local="clr-namespace:Lab9MK">
+
+    <Application.Resources>
+
+        <DataTemplate DataType="{x:Type vm:ContactsListViewModel}">
+            <views:ContactsListView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:AboutViewModel}">
+            <views:AboutView/>
+        </DataTemplate>
+
+    </Application.Resources>
+</Application>
